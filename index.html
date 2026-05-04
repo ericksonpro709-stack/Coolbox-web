@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coolbox Perú</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #111;
+    }
+
+    header {
+      background: #e30613;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: white;
+      margin: 0;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url('https://via.placeholder.com/1200x400') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #e30613;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Coolbox</h1>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#ofertas">Ofertas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Encuentra lo último en tecnología</h2>
+  <p>Accesorios, gadgets y más al mejor precio</p>
+  <a href="#productos" class="btn">Comprar ahora</a>
+</section>
+
+<section id="productos" class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Audífonos">
+    <h3>Audífonos Bluetooth</h3>
+    <p>S/ 129</p>
+    <a href="#" class="btn">Agregar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Smartwatch">
+    <h3>Smartwatch Pro</h3>
+    <p>S/ 249</p>
+    <a href="#" class="btn">Agregar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Teclado">
+    <h3>Teclado Mecánico</h3>
+    <p>S/ 179</p>
+    <a href="#" class="btn">Agregar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Mouse">
+    <h3>Mouse Gamer RGB</h3>
+    <p>S/ 99</p>
+    <a href="#" class="btn">Agregar</a>
+  </div>
+</section>
+
+<footer id="contacto">
+  <p>© 2026 Coolbox Perú - Página de práctica</p>
+</footer>
+
+</body>
+</html>
